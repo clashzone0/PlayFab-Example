@@ -1,5 +1,7 @@
 # Lobbying with Global Matchmaking on Roblox using PlayFab
 
+DEMO: https://www.roblox.com/games/112234212410663/
+
 Server-authoritative lobby, party, and global matchmaking system for Roblox built with **Knit** and **PlayFab**. Client controllers handle UI feedback, zone detection, and audio, while server services own party state, queue transitions, ticket lifecycle, and teleportation.
 
 ---
